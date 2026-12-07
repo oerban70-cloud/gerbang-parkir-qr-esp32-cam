@@ -4,7 +4,7 @@ Tiket parkir hilang, dendanya lima puluh ribu rupiah. Gerbang ini tidak
 pakai tiket kertas lagi: cukup tunjukkan QR code di layar ponsel ke kamera,
 palang gerbang terbuka sendiri.
 
-Video Short-nya: link menyusul setelah upload.
+Video Short-nya: https://www.youtube.com/shorts/U1F8uYibpNY
 
 ## Cara kerja
 
