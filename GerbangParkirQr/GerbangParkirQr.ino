@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://www.youtube.com/shorts/U1F8uYibpNY
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // Gerbang Parkir QR — ESP32-CAM AI Thinker membaca QR code, palang
 // gerbang terbuka otomatis untuk kode yang terdaftar.
 //
